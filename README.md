@@ -5,6 +5,8 @@ Libre Office required to read *.odt
 
 The PDF files are a selection of some of his papers.
 
+The summary also draws on his July 2026 interview on the *Theories of Everything* podcast, [The Story of Conformal Gravity](https://curtjaimungal.substack.com/p/philip-mannheim-the-story-of-conformal-57e).
+
 ## License
 
 The original material in this repository (the summary documents, the local PDF reference list and the notes) is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See `LICENSE`.
